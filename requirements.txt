@@ -1,0 +1,16 @@
+anthropic
+sentence-transformers
+scikit-learn
+hdbscan
+pdfplumber
+pymupdf
+lxml
+pandas
+numpy
+tqdm
+jsonlines
+python-dotenv
+requests
+beautifulsoup4
+brotli
+einops

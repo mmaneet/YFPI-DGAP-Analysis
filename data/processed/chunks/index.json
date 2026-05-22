@@ -1,0 +1,320 @@
+{
+  "documents": [
+    {
+      "doc_type": "NDAA",
+      "doc_year": 2017,
+      "source_path": "data/ndaa/ndaa_2017.xml",
+      "chunks_path": "data/processed/chunks/NDAA_2017.jsonl",
+      "chunk_count": 926,
+      "total_chars": 1793766,
+      "total_token_estimate": 448095,
+      "format": "ndaa"
+    },
+    {
+      "doc_type": "NDAA",
+      "doc_year": 2018,
+      "source_path": "data/ndaa/ndaa_2018.xml",
+      "chunks_path": "data/processed/chunks/NDAA_2018.jsonl",
+      "chunk_count": 754,
+      "total_chars": 1420085,
+      "total_token_estimate": 354733,
+      "format": "ndaa"
+    },
+    {
+      "doc_type": "NDAA",
+      "doc_year": 2019,
+      "source_path": "data/ndaa/ndaa_2019.xml",
+      "chunks_path": "data/processed/chunks/NDAA_2019.jsonl",
+      "chunk_count": 829,
+      "total_chars": 1579263,
+      "total_token_estimate": 394504,
+      "format": "ndaa"
+    },
+    {
+      "doc_type": "NDAA",
+      "doc_year": 2020,
+      "source_path": "data/ndaa/ndaa_2020.xml",
+      "chunks_path": "data/processed/chunks/NDAA_2020.jsonl",
+      "chunk_count": 1214,
+      "total_chars": 2233451,
+      "total_token_estimate": 557904,
+      "format": "ndaa"
+    },
+    {
+      "doc_type": "NDAA",
+      "doc_year": 2021,
+      "source_path": "data/ndaa/ndaa_2021.xml",
+      "chunks_path": "data/processed/chunks/NDAA_2021.jsonl",
+      "chunk_count": 1138,
+      "total_chars": 2474147,
+      "total_token_estimate": 618105,
+      "format": "ndaa"
+    },
+    {
+      "doc_type": "NDAA",
+      "doc_year": 2022,
+      "source_path": "data/ndaa/ndaa_2022.xml",
+      "chunks_path": "data/processed/chunks/NDAA_2022.jsonl",
+      "chunk_count": 863,
+      "total_chars": 1809955,
+      "total_token_estimate": 452168,
+      "format": "ndaa"
+    },
+    {
+      "doc_type": "NDAA",
+      "doc_year": 2023,
+      "source_path": "data/ndaa/ndaa_2023.xml",
+      "chunks_path": "data/processed/chunks/NDAA_2023.jsonl",
+      "chunk_count": 1689,
+      "total_chars": 3607245,
+      "total_token_estimate": 901164,
+      "format": "ndaa"
+    },
+    {
+      "doc_type": "NDAA",
+      "doc_year": 2024,
+      "source_path": "data/ndaa/ndaa_2024.xml",
+      "chunks_path": "data/processed/chunks/NDAA_2024.jsonl",
+      "chunk_count": 1016,
+      "total_chars": 2026442,
+      "total_token_estimate": 506229,
+      "format": "ndaa"
+    },
+    {
+      "doc_type": "NDAA",
+      "doc_year": 2025,
+      "source_path": "data/ndaa/ndaa_2025.xml",
+      "chunks_path": "data/processed/chunks/NDAA_2025.jsonl",
+      "chunk_count": 632,
+      "total_chars": 1085334,
+      "total_token_estimate": 271091,
+      "format": "ndaa"
+    },
+    {
+      "doc_type": "NDAA",
+      "doc_year": 2026,
+      "source_path": "data/ndaa/ndaa_2026.xml",
+      "chunks_path": "data/processed/chunks/NDAA_2026.jsonl",
+      "chunk_count": 1148,
+      "total_chars": 2370170,
+      "total_token_estimate": 592115,
+      "format": "ndaa"
+    },
+    {
+      "doc_type": "MDR",
+      "doc_year": 2019,
+      "source_path": "data/other_docs/MDR_2019.pdf",
+      "chunks_path": "data/processed/chunks/MDR_2019.jsonl",
+      "chunk_count": 23,
+      "total_chars": 53451,
+      "total_token_estimate": 13354,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "MDR",
+      "doc_year": 2022,
+      "source_path": "data/other_docs/MDR_2022.pdf",
+      "chunks_path": "data/processed/chunks/MDR_2022.jsonl",
+      "chunk_count": 68,
+      "total_chars": 170687,
+      "total_token_estimate": 42649,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "NDS",
+      "doc_year": 2018,
+      "source_path": "data/other_docs/NDS_2018.pdf",
+      "chunks_path": "data/processed/chunks/NDS_2018.jsonl",
+      "chunk_count": 12,
+      "total_chars": 52875,
+      "total_token_estimate": 13214,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "NDS",
+      "doc_year": 2022,
+      "source_path": "data/other_docs/NDS_2022.pdf",
+      "chunks_path": "data/processed/chunks/NDS_2022.jsonl",
+      "chunk_count": 68,
+      "total_chars": 170687,
+      "total_token_estimate": 42649,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "NMS",
+      "doc_year": 2004,
+      "source_path": "data/other_docs/NMS_2004.pdf",
+      "chunks_path": "data/processed/chunks/NMS_2004.jsonl",
+      "chunk_count": 29,
+      "total_chars": 89123,
+      "total_token_estimate": 22269,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "NMS",
+      "doc_year": 2011,
+      "source_path": "data/other_docs/NMS_2011.pdf",
+      "chunks_path": "data/processed/chunks/NMS_2011.jsonl",
+      "chunk_count": 10,
+      "total_chars": 58403,
+      "total_token_estimate": 14596,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "NMS",
+      "doc_year": 2015,
+      "source_path": "data/other_docs/NMS_2015.pdf",
+      "chunks_path": "data/processed/chunks/NMS_2015.jsonl",
+      "chunk_count": 12,
+      "total_chars": 43802,
+      "total_token_estimate": 10945,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "NMS",
+      "doc_year": 2022,
+      "source_path": "data/other_docs/NMS_2022.pdf",
+      "chunks_path": "data/processed/chunks/NMS_2022.jsonl",
+      "chunk_count": 12,
+      "total_chars": 12402,
+      "total_token_estimate": 3095,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "NPR",
+      "doc_year": 2010,
+      "source_path": "data/other_docs/NPR_2010.pdf",
+      "chunks_path": "data/processed/chunks/NPR_2010.jsonl",
+      "chunk_count": 66,
+      "total_chars": 144463,
+      "total_token_estimate": 36091,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "NPR",
+      "doc_year": 2018,
+      "source_path": "data/other_docs/NPR_2018.pdf",
+      "chunks_path": "data/processed/chunks/NPR_2018.jsonl",
+      "chunk_count": 13,
+      "total_chars": 33848,
+      "total_token_estimate": 8456,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "NPR",
+      "doc_year": 2022,
+      "source_path": "data/other_docs/NPR_2022.pdf",
+      "chunks_path": "data/processed/chunks/NPR_2022.jsonl",
+      "chunk_count": 68,
+      "total_chars": 170687,
+      "total_token_estimate": 42649,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "NSS",
+      "doc_year": 2002,
+      "source_path": "data/other_docs/NSS_2002.pdf",
+      "chunks_path": "data/processed/chunks/NSS_2002.jsonl",
+      "chunk_count": 17,
+      "total_chars": 83415,
+      "total_token_estimate": 20847,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "NSS",
+      "doc_year": 2006,
+      "source_path": "data/other_docs/NSS_2006.pdf",
+      "chunks_path": "data/processed/chunks/NSS_2006.jsonl",
+      "chunk_count": 56,
+      "total_chars": 127866,
+      "total_token_estimate": 31944,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "NSS",
+      "doc_year": 2010,
+      "source_path": "data/other_docs/NSS_2010.pdf",
+      "chunks_path": "data/processed/chunks/NSS_2010.jsonl",
+      "chunk_count": 26,
+      "total_chars": 191630,
+      "total_token_estimate": 47897,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "NSS",
+      "doc_year": 2015,
+      "source_path": "data/other_docs/NSS_2015.pdf",
+      "chunks_path": "data/processed/chunks/NSS_2015.jsonl",
+      "chunk_count": 30,
+      "total_chars": 101111,
+      "total_token_estimate": 25268,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "NSS",
+      "doc_year": 2017,
+      "source_path": "data/other_docs/NSS_2017.pdf",
+      "chunks_path": "data/processed/chunks/NSS_2017.jsonl",
+      "chunk_count": 69,
+      "total_chars": 161650,
+      "total_token_estimate": 40388,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "NSS",
+      "doc_year": 2022,
+      "source_path": "data/other_docs/NSS_2022.pdf",
+      "chunks_path": "data/processed/chunks/NSS_2022.jsonl",
+      "chunk_count": 36,
+      "total_chars": 159610,
+      "total_token_estimate": 39888,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "QDR",
+      "doc_year": 2001,
+      "source_path": "data/other_docs/QDR_2001.pdf",
+      "chunks_path": "data/processed/chunks/QDR_2001.jsonl",
+      "chunk_count": 38,
+      "total_chars": 174813,
+      "total_token_estimate": 43684,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "QDR",
+      "doc_year": 2006,
+      "source_path": "data/other_docs/QDR_2006.pdf",
+      "chunks_path": "data/processed/chunks/QDR_2006.jsonl",
+      "chunk_count": 59,
+      "total_chars": 273848,
+      "total_token_estimate": 68439,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "QDR",
+      "doc_year": 2010,
+      "source_path": "data/other_docs/QDR_2010.pdf",
+      "chunks_path": "data/processed/chunks/QDR_2010.jsonl",
+      "chunk_count": 134,
+      "total_chars": 305923,
+      "total_token_estimate": 76428,
+      "format": "pdf"
+    },
+    {
+      "doc_type": "QDR",
+      "doc_year": 2014,
+      "source_path": "data/other_docs/QDR_2014.pdf",
+      "chunks_path": "data/processed/chunks/QDR_2014.jsonl",
+      "chunk_count": 63,
+      "total_chars": 180621,
+      "total_token_estimate": 45131,
+      "format": "pdf"
+    }
+  ],
+  "totals": {
+    "documents": 31,
+    "chunks": 11118,
+    "chars": 23160773,
+    "token_estimate": 5785989
+  }
+}

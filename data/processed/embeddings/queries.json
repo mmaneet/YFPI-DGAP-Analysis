@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "axis": "Alliance core commitments",
+    "query": "The United States reaffirms its commitment to NATO collective defense and the Article 5 obligation."
+  },
+  {
+    "id": 2,
+    "axis": "Alliance core commitments",
+    "query": "An attack on one ally is considered an attack on all, and transatlantic security remains indivisible."
+  },
+  {
+    "id": 3,
+    "axis": "Alliance core commitments",
+    "query": "The United States provides security guarantees and assurances to NATO allies and partners across Europe."
+  },
+  {
+    "id": 4,
+    "axis": "Forward presence and basing",
+    "query": "The United States maintains permanent forward-stationed forces in Germany, Italy, and the United Kingdom."
+  },
+  {
+    "id": 5,
+    "axis": "Forward presence and basing",
+    "query": "US rotational forces deploy to Poland, Romania, and the Baltic states to deter Russian aggression."
+  },
+  {
+    "id": 6,
+    "axis": "Forward presence and basing",
+    "query": "Army prepositioned stocks in Europe enable rapid reinforcement and surge operations across the continent."
+  },
+  {
+    "id": 7,
+    "axis": "NATO command structure",
+    "query": "US European Command and the Supreme Allied Commander Europe direct allied operations from SHAPE in Belgium."
+  },
+  {
+    "id": 8,
+    "axis": "NATO command structure",
+    "query": "NATO command structure reforms strengthen Allied Joint Force Commands and the air, land, and maritime component commands."
+  },
+  {
+    "id": 9,
+    "axis": "Nuclear extended deterrence",
+    "query": "The United States maintains forward-deployed nuclear weapons in Europe and supports NATO dual-capable aircraft missions."
+  },
+  {
+    "id": 10,
+    "axis": "Nuclear extended deterrence",
+    "query": "The B61 life extension program sustains the credibility of US extended nuclear deterrence for NATO allies."
+  },
+  {
+    "id": 11,
+    "axis": "Nuclear extended deterrence",
+    "query": "Consultations through the NATO Nuclear Planning Group reinforce shared responsibility for nuclear deterrence in Europe."
+  },
+  {
+    "id": 12,
+    "axis": "Missile defense in Europe",
+    "query": "The European Phased Adaptive Approach deploys Aegis Ashore sites in Romania and Poland for missile defense."
+  },
+  {
+    "id": 13,
+    "axis": "Missile defense in Europe",
+    "query": "NATO integrated air and missile defense, including Patriot and THAAD batteries, protects allied territory in Europe."
+  },
+  {
+    "id": 14,
+    "axis": "Burden-sharing and defense spending",
+    "query": "NATO allies committed at the Wales and Vilnius summits to spend at least two percent of GDP on defense."
+  },
+  {
+    "id": 15,
+    "axis": "Burden-sharing and defense spending",
+    "query": "European allies contribute to alliance burden-sharing by meeting NATO capability targets and the defense investment pledge."
+  },
+  {
+    "id": 16,
+    "axis": "Eastern flank and Russia response",
+    "query": "The European Deterrence Initiative, formerly the European Reassurance Initiative, funds forward presence, exercises, and prepositioning."
+  },
+  {
+    "id": 17,
+    "axis": "Eastern flank and Russia response",
+    "query": "NATO Enhanced Forward Presence battlegroups in the Baltic states and Poland deter Russian aggression on the eastern flank."
+  },
+  {
+    "id": 18,
+    "axis": "Eastern flank and Russia response",
+    "query": "Operation Atlantic Resolve sustains continuous US rotational armored brigade combat teams along NATO's eastern flank."
+  },
+  {
+    "id": 19,
+    "axis": "Ukraine support",
+    "query": "The Ukraine Security Assistance Initiative provides weapons, training, and sustainment to Ukrainian armed forces."
+  },
+  {
+    "id": 20,
+    "axis": "Ukraine support",
+    "query": "Presidential Drawdown Authority transfers US stockpiles, including HIMARS, Stinger, and Javelin systems, to Ukraine."
+  },
+  {
+    "id": 21,
+    "axis": "Ukraine support",
+    "query": "US and allied trainers prepare Ukrainian forces through Security Assistance Group-Ukraine and multinational training missions."
+  },
+  {
+    "id": 22,
+    "axis": "Nordic accession and Arctic posture",
+    "query": "The accession of Finland and Sweden expands NATO's northern flank and reshapes Baltic Sea defense planning."
+  },
+  {
+    "id": 23,
+    "axis": "Nordic accession and Arctic posture",
+    "query": "The United States reinforces its Arctic and High North posture in coordination with Nordic and Baltic allies."
+  },
+  {
+    "id": 24,
+    "axis": "Exercises and interoperability",
+    "query": "Exercises such as DEFENDER-Europe and Steadfast Defender demonstrate transatlantic reinforcement and interoperability with allied forces."
+  },
+  {
+    "id": 25,
+    "axis": "Exercises and interoperability",
+    "query": "Combined bilateral and multinational training across Europe strengthens readiness and interoperability of US and allied forces."
+  },
+  {
+    "id": 26,
+    "axis": "Intelligence and cyber cooperation",
+    "query": "Intelligence sharing with Five Eyes and key European partners supports situational awareness and warning in Europe."
+  },
+  {
+    "id": 27,
+    "axis": "Intelligence and cyber cooperation",
+    "query": "NATO cyber defense cooperation, including the Cooperative Cyber Defence Centre of Excellence in Tallinn, hardens allied networks."
+  },
+  {
+    "id": 28,
+    "axis": "Arms transfers and FMS",
+    "query": "Foreign Military Sales of F-35 aircraft, M1 Abrams tanks, and HIMARS strengthen allied capability across Europe."
+  },
+  {
+    "id": 29,
+    "axis": "Arms transfers and FMS",
+    "query": "Foreign Military Financing and security assistance for Poland and eastern flank states accelerate allied modernization."
+  },
+  {
+    "id": 30,
+    "axis": "NATO enlargement and partnerships",
+    "query": "NATO's open door policy supports the accession of aspirant countries and partnerships with European states."
+  },
+  {
+    "id": 31,
+    "axis": "NATO enlargement and partnerships",
+    "query": "US-EU defense cooperation complements NATO through PESCO, the Strategic Compass, and European defense initiatives."
+  },
+  {
+    "id": 32,
+    "axis": "Defense industrial base cooperation",
+    "query": "Transatlantic defense industrial cooperation supports co-production, technology sharing, and supply chain resilience with allies."
+  },
+  {
+    "id": 33,
+    "axis": "Hybrid and gray-zone threats",
+    "query": "Russian hybrid warfare, disinformation, and election interference threaten allied societies and democratic institutions in Europe."
+  },
+  {
+    "id": 34,
+    "axis": "Hybrid and gray-zone threats",
+    "query": "NATO protects critical undersea cables and pipelines in the Baltic Sea against sabotage and gray-zone activity."
+  },
+  {
+    "id": 35,
+    "axis": "Theater-specific posture",
+    "query": "US and allied forces sustain forward maritime and air presence in the Black Sea region."
+  },
+  {
+    "id": 36,
+    "axis": "Theater-specific posture",
+    "query": "US Sixth Fleet and naval forces in Italy sustain forward presence and crisis response across the Mediterranean."
+  },
+  {
+    "id": 37,
+    "axis": "Force posture review and adjustment",
+    "query": "The Global Posture Review evaluates US force levels across European, Indo-Pacific, and other geographic combatant commands."
+  },
+  {
+    "id": 38,
+    "axis": "Force posture review and adjustment",
+    "query": "The Department of Defense adjusts US force posture in Europe in response to evolving threats and allied contributions."
+  },
+  {
+    "id": 39,
+    "axis": "Russia threat characterization",
+    "query": "Russia remains a persistent threat to European security through revisionism, military aggression, and gray-zone activities."
+  },
+  {
+    "id": 40,
+    "axis": "Russia threat characterization",
+    "query": "Russian aggression in Ukraine and against NATO allies demonstrates the most acute threat to European stability."
+  }
+]
